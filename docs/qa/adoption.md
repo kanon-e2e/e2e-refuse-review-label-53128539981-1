@@ -20,7 +20,7 @@
 
 ## Bootstrap
 
-`in bootstrap since 2027-01-01`
+`ended 2027-01-01`
 
 ## Choices
 
